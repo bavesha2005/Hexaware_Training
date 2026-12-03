@@ -1,4 +1,4 @@
-# Hexaware Python Track — Day 13
+# Day 13 - Protocols, Special Methods and String Handling
 
 ## Structure
 
