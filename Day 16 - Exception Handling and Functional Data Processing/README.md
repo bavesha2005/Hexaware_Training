@@ -1,4 +1,4 @@
-# Python Track – Day 16: Exception Handling and Functional Data Processing
+# Day 16: Exception Handling and Functional Data Processing
 
 ## Structure
 - `Set_1_Payment_File_Ingestion/` — CSV validation, custom exception hierarchy, context-managed audit logging, failure summaries.
